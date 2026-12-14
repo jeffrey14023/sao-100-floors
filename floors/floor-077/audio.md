@@ -17,7 +17,8 @@ ai_assisted: true
 - **結構與循環點（Loop）**：約 90 秒，結尾無縫接回開頭
 - **AI / 編曲參考 Prompt**：`Warm, lively fantasy theme for a wetland transit station, evoking travelers arriving and departing. Bright and welcoming without feeling rushed. Tin whistle lead, acoustic guitar, light hand drum, G major, 108 BPM, 4/4 time, original composition, seamless 90-second loop.`
 ## 2. 野外與迷宮氛圍（Field & Labyrinth）
-
+- **野外動態變奏**：依天氣切換。雨天以雨打木棧道、水面細響和偶發遠雷為主；放晴時可聽見水鳥、昆蟲與微風。日夜不另作變化。
+- **迷宮氛圍設計**：以間歇滴水聲和旅人的腳步回響為主，營造安靜的探索感。
 ## 3. 守層 Boss 戰配樂（Boss Battle）
 - **Phase 1**：以緊繃的機械節奏和冷硬音色建立壓迫感，配合燈塔強光攻擊逐步增強。
 - **Phase 2（轉階段）**：積雨機關啟動時加入雨聲與沉重打擊，提升戰鬥壓力。
